@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>PubliFunsoges | Publicidad y Diseño</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+header{
+    background:linear-gradient(120deg,#0d47a1,#1976d2,#ff9800);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+header h1{
+    font-size:3em;
+    margin-bottom:10px;
+}
+header p{
+    font-size:1.2em;
+    max-width:700px;
+    margin:auto;
+}
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 30px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+}
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.2em;
+}
+.beneficios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-bottom:60px;
+}
+.beneficio{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+.catalogo{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+    text-align:center;
+}
+.precio{
+    font-size:1.6em;
+    color:#ff9800;
+    margin:15px 0;
+}
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PubliFunsoges</h1>
+    <p>Impulsamos tu negocio con publicidad creativa, diseño profesional e impresiones de alto impacto.</p>
+    <a class="btn" href="https://wa.me/573242575785?text=Hola%20quiero%20cotizar%20servicios%20publicitarios" target="_blank">
+        Cotiza ahora por WhatsApp
+    </a>
+</header>
+
+<section class="section">
+    <h2>¿Por qué elegirnos?</h2>
+    <div class="beneficios">
+        <div class="beneficio">✔ Diseños profesionales y personalizados</div>
+        <div class="beneficio">✔ Atención rápida por WhatsApp</div>
+        <div class="beneficio">✔ Precios competitivos</div>
+        <div class="beneficio">✔ Entregas puntuales</div>
+    </div>
+
+    <h2>Catálogo de Servicios</h2>
+
+    <div class="catalogo">
+
+        <div class="card">
+            <h3>Diseño de Logos</h3>
+            <p>Identidad visual profesional para tu marca.</p>
+            <div class="precio">$250.000 COP</div>
+            <a class="btn" href="https://wa.me/573242575785?text=Quiero%20cotizar%20diseño%20de%20logo" target="_blank">Cotizar</a>
+        </div>
+
+        <div class="card">
+            <h3>Banners Publicitarios</h3>
+            <p>Diseños para redes sociales y campañas.</p>
+            <div class="precio">$80.000 COP</div>
+            <a class="btn" href="https://wa.me/573242575785?text=Quiero%20cotizar%20banners%20publicitarios" target="_blank">Cotizar</a>
+        </div>
+
+        <div class="card">
+            <h3>Volantes Digitales</h3>
+            <p>Promociona tus productos o servicios.</p>
+            <div class="precio">$60.000 COP</div>
+            <a class="btn" href="https://wa.me/573242575785?text=Quiero%20cotizar%20volantes%20digitales" target="_blank">Cotizar</a>
+        </div>
+
+        <div class="card">
+            <h3>Impresiones Publicitarias</h3>
+            <p>Pendones, tarjetas, avisos y más.</p>
+            <div class="precio">Desde $50.000 COP</div>
+            <a class="btn" href="https://wa.me/573242575785?text=Quiero%20cotizar%20impresiones%20publicitarias" target="_blank">Cotizar</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 PubliFunsoges | Publicidad & Diseño</p>
+</footer>
+
+</body>
+</html>
+
